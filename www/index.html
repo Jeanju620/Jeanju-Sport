@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Jeanju Sport</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <style>
+    body { background: #0b0f19; color: #f1f5f9; font-family: system-ui, -apple-system, sans-serif; }
+    .tv-focus:focus { outline: 3px solid #38bdf8; outline-offset: 2px; transform: scale(1.01); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .yt-shield { position: absolute; inset: 0; z-index: 10; background: transparent; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- En-tête -->
+  <header class="sticky top-0 z-30 bg-slate-950/95 backdrop-blur border-b border-slate-800 px-4 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="bg-sky-500 text-slate-950 font-black px-2 py-0.5 rounded text-sm">NO SPOIL</span>
+      <h1 class="font-bold text-lg tracking-tight">Jeanju Sport</h1>
+    </div>
+    <div class="flex items-center gap-2 text-xs">
+      <span id="sync-status" class="text-emerald-400">● Synchronisé</span>
+    </div>
+  </header>
+
+  <!-- Ruban Calendrier J-7 à J+21 -->
+  <section class="bg-slate-900 border-b border-slate-800 px-3 py-2">
+    <div id="date-strip" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+  </section>
+
+  <!-- Filtres rapides -->
+  <section class="px-4 py-3 flex gap-2 overflow-x-auto no-scrollbar border-b border-slate-800/60">
+    <button onclick="setFilter('ALL')" class="filter-btn tv-focus px-3 py-1.5 rounded-full text-xs font-semibold bg-sky-500 text-slate-950" data-filter="ALL">Tout</button>
+    <button onclick="setFilter('MY_TEAMS')" class="filter-btn tv-focus px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-800 text-slate-200" data-filter="MY_TEAMS">★ Mes Équipes</button>
+    <button onclick="setFilter('UNWATCHED')" class="filter-btn tv-focus px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-800 text-slate-200" data-filter="UNWATCHED">À rattraper</button>
+    <button onclick="setFilter('Football')" class="filter-btn tv-focus px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-800 text-slate-200" data-filter="Football">Football</button>
+    <button onclick="setFilter('Rugby')" class="filter-btn tv-focus px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-800 text-slate-200" data-filter="Rugby">Rugby</button>
+    <button onclick="setFilter('Handball')" class="filter-btn tv-focus px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-800 text-slate-200" data-filter="Handball">Handball</button>
+    <button onclick="setFilter('US')" class="filter-btn tv-focus px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-800 text-slate-200" data-filter="US">MLB / NFL</button>
+    <button onclick="setFilter('Formule 1')" class="filter-btn tv-focus px-3 py-1.5 rounded-full text-xs font-semibold bg-slate-800 text-slate-200" data-filter="Formule 1">Formule 1</button>
+  </section>
+
+  <!-- Liste des rencontres (zéro score) -->
+  <main id="matches-list" class="flex-1 p-4 space-y-3 max-w-4xl w-full mx-auto"></main>
+
+  <!-- Modale Lecteur Vidéo Zéro Spoil -->
+  <div id="player-modal" class="fixed inset-0 z-50 bg-black/95 hidden flex-col justify-center p-4">
+    <div class="max-w-4xl w-full mx-auto space-y-3">
+      <div class="flex items-center justify-between">
+        <div>
+          <span id="modal-comp" class="text-xs uppercase tracking-wider text-sky-400 font-bold"></span>
+          <h2 id="modal-title" class="text-lg font-bold text-white"></h2>
+        </div>
+        <button onclick="closePlayer()" class="tv-focus bg-slate-800 hover:bg-slate-700 text-white px-4 py-2 rounded-lg text-sm font-semibold">Fermer ✕</button>
+      </div>
+
+      <div class="relative w-full aspect-video bg-slate-950 rounded-xl overflow-hidden border border-slate-800">
+        <div id="yt-player"></div>
+        <div class="yt-shield" onclick="togglePlay()"></div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 bg-slate-900 p-3 rounded-xl border border-slate-800">
+        <div class="flex items-center gap-2">
+          <button onclick="seekBy(-15)" class="tv-focus bg-slate-800 px-3 py-2 rounded-lg text-sm font-semibold">↺ -15s</button>
+          <button id="play-pause-btn" onclick="togglePlay()" class="tv-focus bg-sky-500 text-slate-950 px-5 py-2 rounded-lg text-sm font-bold">Pause / Lecture</button>
+          <button onclick="seekBy(15)" class="tv-focus bg-slate-800 px-3 py-2 rounded-lg text-sm font-semibold">+15s ↻</button>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="mark-watched-btn" onclick="markCurrentAsWatched()" class="tv-focus bg-emerald-500 text-slate-950 px-4 py-2 rounded-lg text-sm font-bold">✓ Marquer comme Vu</button>
+        </div>
+      </div>
+
+      <!-- Zone Révélation du Score à la demande avec confirmation -->
+      <div id="score-spoiler-box" class="bg-slate-900/90 border border-slate-800 rounded-xl p-3 flex flex-wrap items-center justify-between gap-3">
+        <div id="score-step-initial" class="flex items-center justify-between w-full gap-3">
+          <span class="text-xs text-slate-400">Score masqué par sécurité anti-spoiler</span>
+          <button onclick="requestScoreConfirmation()" class="tv-focus bg-amber-500/20 hover:bg-amber-500/30 border border-amber-500/40 text-amber-300 px-4 py-2 rounded-lg text-xs font-bold">
+            Révéler le score
+          </button>
+        </div>
+
+        <div id="score-step-confirm" class="hidden items-center justify-between w-full gap-3">
+          <span class="text-xs font-semibold text-amber-300">Confirmer l'affichage du score ?</span>
+          <div class="flex items-center gap-2">
+            <button onclick="cancelScoreReveal()" class="tv-focus bg-slate-800 text-slate-300 px-3 py-1.5 rounded-lg text-xs font-semibold">Annuler</button>
+            <button onclick="confirmAndFetchScore()" class="tv-focus bg-amber-500 text-slate-950 px-4 py-1.5 rounded-lg text-xs font-bold">Oui, révéler</button>
+          </div>
+        </div>
+
+        <div id="score-step-revealed" class="hidden items-center justify-between w-full gap-3">
+          <span class="text-xs text-slate-400">Résultat révélé :</span>
+          <span id="revealed-score-value" class="text-sm font-black text-white bg-slate-800 px-3 py-1.5 rounded-lg"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script>
+    const SUPABASE_URL = "https://TON-PROJET.supabase.co";
+    const SUPABASE_ANON_KEY = "TA_CLE_ANON_PUBLIQUE";
+    const useSupabase = !SUPABASE_URL.includes("TON-PROJET");
+    const sb = useSupabase ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
+
+    const FAVORITE_KEYWORDS = [
+      "phillies", "philadelphia", "eagles", "real madrid", "wrexham",
+      "toulouse", "stade toulousain", "montpellier", "france",
+      "marseille", "olympique de marseille", "auxerre", "aj auxerre"
+    ];
+
+    let allMatches = [];
+    let watchedIds = new Set(JSON.parse(localStorage.getItem("watched_ids") || "[]"));
+    let selectedDate = new Date().toISOString().slice(0, 10);
+    let currentFilter = "ALL";
+    let activeMatchId = null;
+    let ytPlayer = null;
+    const revealedScoresSession = new Map();
+
+    function isFavoriteMatch(m) {
+      const hay = `${m.home || ""} ${m.away || ""} ${m.comp || ""}`.toLowerCase();
+      return FAVORITE_KEYWORDS.some(k => hay.includes(k));
+    }
+
+    function renderDateStrip() {
+      const strip = document.getElementById("date-strip");
+      strip.innerHTML = "";
+      const today = new Date();
+      for (let offset = -7; offset <= 21; offset++) {
+        const d = new Date(today);
+        d.setDate(today.getDate() + offset);
+        const iso = d.toISOString().slice(0, 10);
+        const label = offset === 0 ? "Aujourd'hui" : offset === -1 ? "Hier" : offset === 1 ? "Demain" : d.toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" });
+        const active = iso === selectedDate;
+        const btn = document.createElement("button");
+        btn.className = `tv-focus shrink-0 px-3 py-2 rounded-lg text-xs font-semibold transition ${active ? "bg-sky-500 text-slate-950" : "bg-slate-800/80 text-slate-300 hover:bg-slate-700"}`;
+        btn.textContent = label;
+        btn.onclick = () => { selectedDate = iso; renderDateStrip(); renderMatches(); };
+        strip.appendChild(btn);
+      }
+    }
+
+    async function loadData() {
+      if (sb) {
+        const { data: mData } = await sb
+          .from("matches")
+          .select("id,date,time,sport,comp,home,away,status,match_key,youtube_id,video_lang,locked_by")
+          .order("date")
+          .order("time");
+        const { data: wData } = await sb.from("watched_history").select("match_id");
+        if (mData) allMatches = mData;
+        if (wData) watchedIds = new Set(wData.map(x => x.match_id));
+      } else {
+        const res = await fetch("./catalog.json");
+        const raw = await res.json();
+        allMatches = raw.map(({ score_label, ...safeMatch }) => safeMatch);
+      }
+      renderMatches();
+    }
+
+    function setFilter(f) {
+      currentFilter = f;
+      document.querySelectorAll(".filter-btn").forEach(b => {
+        const isSelected = b.dataset.filter === f;
+        b.className = `filter-btn tv-focus px-3 py-1.5 rounded-full text-xs font-semibold ${isSelected ? "bg-sky-500 text-slate-950" : "bg-slate-800 text-slate-200"}`;
+      });
+      renderMatches();
+    }
+
+    function renderMatches() {
+      const container = document.getElementById("matches-list");
+      const filtered = allMatches.filter(m => {
+        if (m.date !== selectedDate) return false;
+        if (currentFilter === "MY_TEAMS") return isFavoriteMatch(m);
+        if (currentFilter === "UNWATCHED") return m.youtube_id && !watchedIds.has(m.id);
+        if (currentFilter === "US") return m.sport === "Baseball" || m.sport === "Foot US";
+        if (currentFilter !== "ALL") return m.sport === currentFilter;
+        return true;
+      });
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="text-center py-12 text-slate-400 text-sm">Aucune rencontre programmée ou filtrée pour cette date.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(m => {
+        const isWatched = watchedIds.has(m.id);
+        const isLocked = m.locked_by && !watchedIds.has(m.locked_by);
+        const title = m.away ? `${m.home}  vs  ${m.away}` : m.home;
+
+        let actionHtml = "";
+        if (isLocked) {
+          actionHtml = `<span class="px-3 py-1.5 rounded-lg bg-amber-500/15 text-amber-300 text-xs font-semibold">🔒 Voir l'étape précédente</span>`;
+        } else if (m.youtube_id) {
+          actionHtml = `<button onclick="openPlayer('${m.id}')" class="tv-focus px-4 py-2 rounded-lg ${isWatched ? "bg-slate-800 text-slate-300" : "bg-sky-500 text-slate-950 font-bold"} text-xs">
+            ${isWatched ? "✓ Revoir" : "▶ Voir le résumé"} ${m.video_lang ? `(${m.video_lang})` : ""}
+          </button>`;
+        } else {
+          actionHtml = `<span class="px-3 py-1.5 rounded-lg bg-slate-800/70 text-slate-400 text-xs">${m.time} · À venir</span>`;
+        }
+
+        return `
+          <div class="bg-slate-900/90 border border-slate-800 rounded-xl p-4 flex items-center justify-between gap-4">
+            <div class="space-y-1">
+              <div class="flex items-center gap-2 text-xs text-slate-400">
+                <span class="font-bold text-sky-400">${m.sport}</span>
+                <span>·</span>
+                <span>${m.comp}</span>
+                <span>·</span>
+                <span>${m.time}</span>
+              </div>
+              <div class="font-bold text-base text-white">${title}</div>
+            </div>
+            <div>${actionHtml}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function resetScoreSpoilerState() {
+      document.getElementById("score-step-initial").classList.remove("hidden");
+      document.getElementById("score-step-initial").classList.add("flex");
+      document.getElementById("score-step-confirm").classList.add("hidden");
+      document.getElementById("score-step-confirm").classList.remove("flex");
+      document.getElementById("score-step-revealed").classList.add("hidden");
+      document.getElementById("score-step-revealed").classList.remove("flex");
+      document.getElementById("revealed-score-value").textContent = "";
+    }
+
+    function requestScoreConfirmation() {
+      document.getElementById("score-step-initial").classList.add("hidden");
+      document.getElementById("score-step-initial").classList.remove("flex");
+      document.getElementById("score-step-confirm").classList.remove("hidden");
+      document.getElementById("score-step-confirm").classList.add("flex");
+    }
+
+    function cancelScoreReveal() {
+      resetScoreSpoilerState();
+    }
+
+    async function confirmAndFetchScore() {
+      if (!activeMatchId) return;
+      let scoreText = revealedScoresSession.get(activeMatchId);
+      if (!scoreText && sb) {
+        const { data } = await sb
+          .from("matches")
+          .select("score_label")
+          .eq("id", activeMatchId)
+          .single();
+        scoreText = data?.score_label || "Score indisponible";
+        revealedScoresSession.set(activeMatchId, scoreText);
+      } else if (!scoreText) {
+        scoreText = "Score non renseigné (mode local)";
+      }
+      document.getElementById("revealed-score-value").textContent = scoreText;
+      document.getElementById("score-step-confirm").classList.add("hidden");
+      document.getElementById("score-step-confirm").classList.remove("flex");
+      document.getElementById("score-step-revealed").classList.remove("hidden");
+      document.getElementById("score-step-revealed").classList.add("flex");
+    }
+
+    function onYouTubeIframeAPIReady() {
+      ytPlayer = new YT.Player("yt-player", {
+        height: "100%",
+        width: "100%",
+        playerVars: { controls: 0, disablekb: 1, rel: 0, modestbranding: 1, iv_load_policy: 3, fs: 0 }
+      });
+    }
+
+    function openPlayer(matchId) {
+      const match = allMatches.find(m => m.id === matchId);
+      if (!match || !match.youtube_id) return;
+      activeMatchId = matchId;
+      resetScoreSpoilerState();
+      document.getElementById("modal-comp").textContent = `${match.sport} · ${match.comp}`;
+      document.getElementById("modal-title").textContent = match.away ? `${match.home} vs ${match.away}` : match.home;
+      document.getElementById("player-modal").classList.remove("hidden");
+      document.getElementById("player-modal").classList.add("flex");
+      ytPlayer.loadVideoById(match.youtube_id);
+    }
+
+    function closePlayer() {
+      if (ytPlayer && ytPlayer.stopVideo) ytPlayer.stopVideo();
+      resetScoreSpoilerState();
+      document.getElementById("player-modal").classList.add("hidden");
+      document.getElementById("player-modal").classList.remove("flex");
+      activeMatchId = null;
+    }
+
+    function togglePlay() {
+      if (!ytPlayer) return;
+      if (ytPlayer.getPlayerState() === YT.PlayerState.PLAYING) ytPlayer.pauseVideo();
+      else ytPlayer.playVideo();
+    }
+
+    function seekBy(seconds) {
+      if (!ytPlayer) return;
+      ytPlayer.seekTo(Math.max(0, ytPlayer.getCurrentTime() + seconds), true);
+    }
+
+    async function markCurrentAsWatched() {
+      if (!activeMatchId) return;
+      watchedIds.add(activeMatchId);
+      localStorage.setItem("watched_ids", JSON.stringify([...watchedIds]));
+      if (sb) await sb.from("watched_history").upsert({ match_id: activeMatchId });
+      closePlayer();
+      renderMatches();
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" || e.key === "Backspace") {
+        if (!document.getElementById("player-modal").classList.contains("hidden")) {
+          e.preventDefault();
+          closePlayer();
+        }
+      }
+    });
+
+    renderDateStrip();
+    loadData();
+  </script>
+</body>
+</html>
