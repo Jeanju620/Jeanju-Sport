@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Jeanju Sport</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -59,7 +60,19 @@
 
       <div class="relative w-full aspect-video bg-slate-950 rounded-xl overflow-hidden border border-slate-800">
         <div id="yt-player"></div>
-        <div class="yt-shield" onclick="togglePlay()"></div>
+        <div id="yt-shield" class="yt-shield" onclick="togglePlay()"></div>
+
+        <!-- Secours si YouTube bloque la lecture intégrée -->
+        <div id="embed-fallback-banner" class="hidden absolute inset-0 z-20 bg-slate-950/95 flex flex-col items-center justify-center p-6 text-center space-y-4">
+          <div class="text-amber-300 font-bold text-base">Lecture intégrée bloquée par la chaîne ou la région</div>
+          <p class="text-xs text-slate-400 max-w-md">
+            Certaines vidéos officielles interdisent la lecture dans un lecteur externe ou appliquent une restriction géographique.
+          </p>
+          <a id="youtube-direct-link" href="#" target="_blank" rel="noopener noreferrer"
+             class="tv-focus bg-red-600 hover:bg-red-500 text-white px-5 py-2.5 rounded-xl text-sm font-bold">
+            ↗ Ouvrir directement sur YouTube
+          </a>
+        </div>
       </div>
 
       <div class="flex flex-wrap items-center justify-between gap-3 bg-slate-900 p-3 rounded-xl border border-slate-800">
@@ -67,6 +80,10 @@
           <button onclick="seekBy(-15)" class="tv-focus bg-slate-800 px-3 py-2 rounded-lg text-sm font-semibold">↺ -15s</button>
           <button id="play-pause-btn" onclick="togglePlay()" class="tv-focus bg-sky-500 text-slate-950 px-5 py-2 rounded-lg text-sm font-bold">Pause / Lecture</button>
           <button onclick="seekBy(15)" class="tv-focus bg-slate-800 px-3 py-2 rounded-lg text-sm font-semibold">+15s ↻</button>
+          <a id="youtube-external-btn" href="#" target="_blank" rel="noopener noreferrer"
+             class="tv-focus bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-2 rounded-lg text-xs font-semibold">
+            YouTube ↗
+          </a>
         </div>
         <div class="flex items-center gap-2">
           <button id="mark-watched-btn" onclick="markCurrentAsWatched()" class="tv-focus bg-emerald-500 text-slate-950 px-4 py-2 rounded-lg text-sm font-bold">✓ Marquer comme Vu</button>
@@ -111,12 +128,21 @@
       "marseille", "olympique de marseille", "auxerre", "aj auxerre"
     ];
 
+    function getLocalIsoDate(offsetDays = 0) {
+      const d = new Date();
+      d.setHours(12, 0, 0, 0);
+      d.setDate(d.getDate() + offsetDays);
+      return d.toLocaleDateString("en-CA");
+    }
+
     let allMatches = [];
     let watchedIds = new Set(JSON.parse(localStorage.getItem("watched_ids") || "[]"));
-    let selectedDate = new Date().toISOString().slice(0, 10);
+    let selectedDate = getLocalIsoDate(0);
     let currentFilter = "ALL";
     let activeMatchId = null;
     let ytPlayer = null;
+    let ytReady = false;
+    let pendingVideoId = null;
     const revealedScoresSession = new Map();
 
     function isFavoriteMatch(m) {
@@ -127,11 +153,11 @@
     function renderDateStrip() {
       const strip = document.getElementById("date-strip");
       strip.innerHTML = "";
-      const today = new Date();
       for (let offset = -7; offset <= 21; offset++) {
-        const d = new Date(today);
-        d.setDate(today.getDate() + offset);
-        const iso = d.toISOString().slice(0, 10);
+        const d = new Date();
+        d.setHours(12, 0, 0, 0);
+        d.setDate(d.getDate() + offset);
+        const iso = d.toLocaleDateString("en-CA");
         const label = offset === 0 ? "Aujourd'hui" : offset === -1 ? "Hier" : offset === 1 ? "Demain" : d.toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" });
         const active = iso === selectedDate;
         const btn = document.createElement("button");
@@ -261,11 +287,46 @@
       document.getElementById("score-step-revealed").classList.add("flex");
     }
 
+    function showEmbedFallback(youtubeId) {
+      const watchUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(youtubeId)}`;
+      document.getElementById("youtube-direct-link").href = watchUrl;
+      document.getElementById("youtube-external-btn").href = watchUrl;
+      document.getElementById("embed-fallback-banner").classList.remove("hidden");
+    }
+
+    function hideEmbedFallback() {
+      document.getElementById("embed-fallback-banner").classList.add("hidden");
+    }
+
     function onYouTubeIframeAPIReady() {
       ytPlayer = new YT.Player("yt-player", {
         height: "100%",
         width: "100%",
-        playerVars: { controls: 0, disablekb: 1, rel: 0, modestbranding: 1, iv_load_policy: 3, fs: 0 }
+        playerVars: {
+          controls: 0,
+          disablekb: 1,
+          rel: 0,
+          modestbranding: 1,
+          iv_load_policy: 3,
+          fs: 0,
+          origin: window.location.origin
+        },
+        events: {
+          onReady: () => {
+            ytReady = true;
+            if (pendingVideoId) {
+              ytPlayer.loadVideoById(pendingVideoId);
+              pendingVideoId = null;
+            }
+          },
+          onError: (event) => {
+            const match = allMatches.find(m => m.id === activeMatchId);
+            if (match && match.youtube_id) {
+              showEmbedFallback(match.youtube_id);
+            }
+            console.warn("YouTube Player error:", event.data);
+          }
+        }
       });
     }
 
@@ -274,29 +335,41 @@
       if (!match || !match.youtube_id) return;
       activeMatchId = matchId;
       resetScoreSpoilerState();
+      hideEmbedFallback();
+
+      const watchUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(match.youtube_id)}`;
+      document.getElementById("youtube-direct-link").href = watchUrl;
+      document.getElementById("youtube-external-btn").href = watchUrl;
       document.getElementById("modal-comp").textContent = `${match.sport} · ${match.comp}`;
       document.getElementById("modal-title").textContent = match.away ? `${match.home} vs ${match.away}` : match.home;
       document.getElementById("player-modal").classList.remove("hidden");
       document.getElementById("player-modal").classList.add("flex");
-      ytPlayer.loadVideoById(match.youtube_id);
+
+      if (ytReady && ytPlayer && ytPlayer.loadVideoById) {
+        ytPlayer.loadVideoById(match.youtube_id);
+      } else {
+        pendingVideoId = match.youtube_id;
+      }
     }
 
     function closePlayer() {
+      pendingVideoId = null;
       if (ytPlayer && ytPlayer.stopVideo) ytPlayer.stopVideo();
       resetScoreSpoilerState();
+      hideEmbedFallback();
       document.getElementById("player-modal").classList.add("hidden");
       document.getElementById("player-modal").classList.remove("flex");
       activeMatchId = null;
     }
 
     function togglePlay() {
-      if (!ytPlayer) return;
+      if (!ytPlayer || !ytReady) return;
       if (ytPlayer.getPlayerState() === YT.PlayerState.PLAYING) ytPlayer.pauseVideo();
       else ytPlayer.playVideo();
     }
 
     function seekBy(seconds) {
-      if (!ytPlayer) return;
+      if (!ytPlayer || !ytReady) return;
       ytPlayer.seekTo(Math.max(0, ytPlayer.getCurrentTime() + seconds), true);
     }
 
