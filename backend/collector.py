@@ -186,11 +186,20 @@ def fetch_calendar_window() -> list:
     start_date = today - timedelta(days=7)
     end_date = today + timedelta(days=21)
     events = []
+    headers = {"User-Agent": "JeanjuSport/1.0"}
 
     for lg in LEAGUES_CALENDAR:
         for endpoint in ["eventspastleague.php", "eventsnextleague.php"]:
             url = f"https://www.thesportsdb.com/api/v1/json/3/{endpoint}?id={lg['id']}"
-            data = requests.get(url, timeout=10).json().get("events") or []
+            try:
+                resp = requests.get(url, headers=headers, timeout=10)
+                if resp.status_code != 200 or not resp.text.strip():
+                    continue
+                payload = resp.json()
+            except Exception:
+                continue
+
+            data = payload.get("events") or []
             for ev in data:
                 ev_date_str = ev.get("dateEvent")
                 if not ev_date_str:
