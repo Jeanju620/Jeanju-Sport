@@ -269,6 +269,12 @@ def build_and_sync():
         if (datetime.strptime(curr_ev["date"], "%Y-%m-%d") - datetime.strptime(prev_ev["date"], "%Y-%m-%d")).days <= 2:
             curr_ev["locked_by"] = prev_ev["id"]
 
+    # Déduplication stricte par id avant sauvegarde locale et envoi Supabase
+    deduped = {}
+    for item in calendar:
+        deduped[item["id"]] = item
+    calendar = list(deduped.values())
+
     calendar.sort(key=lambda x: (x["date"], x["time"]))
 
     # Fichier local public sans score_label
@@ -278,7 +284,7 @@ def build_and_sync():
     with open(os.path.join(output_dir, "catalog.json"), "w", encoding="utf-8") as f:
         json.dump(public_catalog, f, ensure_ascii=False, indent=2)
 
-    # Envoi complet vers Supabase
+    # Envoi complet vers Supabase avec vérification stricte du statut HTTP
     if SUPABASE_URL.startswith("https://") and "TON-PROJET" not in SUPABASE_URL:
         headers = {
             "apikey": SUPABASE_KEY,
@@ -286,7 +292,8 @@ def build_and_sync():
             "Content-Type": "application/json",
             "Prefer": "resolution=merge-duplicates"
         }
-        requests.post(f"{SUPABASE_URL}/rest/v1/matches", headers=headers, json=calendar, timeout=15)
+        resp = requests.post(f"{SUPABASE_URL}/rest/v1/matches", headers=headers, json=calendar, timeout=15)
+        resp.raise_for_status()
 
 
 if __name__ == "__main__":
