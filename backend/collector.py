@@ -16,30 +16,30 @@ youtube = build("youtube", "v3", developerKey=YOUTUBE_API_KEY)
 # 1. Chaînes YouTube officielles par ordre de priorité (prio=1 FR, prio=2 International)
 CHANNELS = [
     # --- FOOTBALL ---
-    {"id": "UCQsH5XtIc9hONE1BQjucM0g", "handle": "@Ligue1", "name": "Ligue 1 McDonald's", "sport": "Football", "comp": "Ligue 1", "prio": 1, "min_sec": 135},
-    {"id": "UC8ggH3zU61XO0nMskSQwZdA", "handle": "@CanalplusSport", "name": "CANAL+ Sport", "sport": "Football", "comp": "Coupes d'Europe", "prio": 1, "min_sec": 180},
-    {"id": None, "handle": "@beINSPORTSFrance", "name": "beIN SPORTS France", "sport": "Football", "comp": "Coupes & Liga FR", "prio": 1, "min_sec": 150},
-    {"id": None, "handle": "@realmadrid", "name": "Real Madrid", "sport": "Football", "comp": "Real Madrid", "prio": 2, "min_sec": 180},
-    {"id": "UCS7BAYpqOSaYy-pZp6oO4PA", "handle": "@WxmAFCofficial", "name": "Wrexham AFC", "sport": "Football", "comp": "Wrexham AFC", "prio": 2, "min_sec": 180},
-    {"id": None, "handle": "@UEFA", "name": "UEFA", "sport": "Football", "comp": "Coupes d'Europe INT", "prio": 2, "min_sec": 180},
+    {"id": "UCQsH5XtIc9hONE1BQjucM0g", "handle": "@Ligue1", "name": "Ligue 1 McDonald's", "sport": "Football", "comp": "Ligue 1", "prio": 1, "min_sec": 90},
+    {"id": "UC8ggH3zU61XO0nMskSQwZdA", "handle": "@CanalplusSport", "name": "CANAL+ Sport", "sport": "Football", "comp": "Coupes d'Europe", "prio": 1, "min_sec": 150},
+    {"id": None, "handle": "@beINSPORTSFrance", "name": "beIN SPORTS France", "sport": "Football", "comp": "Coupes & Liga FR", "prio": 1, "min_sec": 120},
+    {"id": None, "handle": "@realmadrid", "name": "Real Madrid", "sport": "Football", "comp": "Real Madrid", "prio": 2, "min_sec": 150},
+    {"id": "UCS7BAYpqOSaYy-pZp6oO4PA", "handle": "@WxmAFCofficial", "name": "Wrexham AFC", "sport": "Football", "comp": "Wrexham AFC", "prio": 2, "min_sec": 150},
+    {"id": None, "handle": "@UEFA", "name": "UEFA", "sport": "Football", "comp": "Coupes d'Europe INT", "prio": 2, "min_sec": 150},
 
     # --- RUGBY ---
-    {"id": None, "handle": "@top14rugby", "name": "TOP 14 - Officiel", "sport": "Rugby", "comp": "Top 14", "prio": 1, "min_sec": 150},
-    {"id": None, "handle": "@stadetoulousain", "name": "Stade Toulousain", "sport": "Rugby", "comp": "Stade Toulousain", "prio": 1, "min_sec": 150},
-    {"id": None, "handle": "@InvestecChampionsCup", "name": "Investec Champions Cup", "sport": "Rugby", "comp": "Champions Cup", "prio": 2, "min_sec": 180},
-    {"id": None, "handle": "@FranceRugby", "name": "France Rugby", "sport": "Rugby", "comp": "Équipe de France Rugby", "prio": 1, "min_sec": 150},
+    {"id": None, "handle": "@top14rugby", "name": "TOP 14 - Officiel", "sport": "Rugby", "comp": "Top 14", "prio": 1, "min_sec": 120},
+    {"id": None, "handle": "@stadetoulousain", "name": "Stade Toulousain", "sport": "Rugby", "comp": "Stade Toulousain", "prio": 1, "min_sec": 120},
+    {"id": None, "handle": "@InvestecChampionsCup", "name": "Investec Champions Cup", "sport": "Rugby", "comp": "Champions Cup", "prio": 2, "min_sec": 150},
+    {"id": None, "handle": "@FranceRugby", "name": "France Rugby", "sport": "Rugby", "comp": "Équipe de France Rugby", "prio": 1, "min_sec": 120},
 
     # --- HANDBALL ---
-    {"id": "UCyUFNfWWyfJgnG6j0rWbxMQ", "handle": "@LNHTV_handball", "name": "LNH / StarLigue", "sport": "Handball", "comp": "StarLigue", "prio": 1, "min_sec": 140},
-    {"id": None, "handle": "@FFHandball", "name": "FFHandball", "sport": "Handball", "comp": "Sélections Handball FR", "prio": 1, "min_sec": 140},
-    {"id": None, "handle": "@HomeofHandball", "name": "EHF / Home of Handball", "sport": "Handball", "comp": "EHF / Sélections INT", "prio": 2, "min_sec": 140},
+    {"id": "UCyUFNfWWyfJgnG6j0rWbxMQ", "handle": "@LNHTV_handball", "name": "LNH / StarLigue", "sport": "Handball", "comp": "StarLigue", "prio": 1, "min_sec": 110},
+    {"id": None, "handle": "@FFHandball", "name": "FFHandball", "sport": "Handball", "comp": "Sélections Handball FR", "prio": 1, "min_sec": 110},
+    {"id": None, "handle": "@HomeofHandball", "name": "EHF / Home of Handball", "sport": "Handball", "comp": "EHF / Sélections INT", "prio": 2, "min_sec": 110},
 
     # --- SPORTS US ---
-    {"id": "UCoLrcjPV5PbUrUyXq5mjc_A", "handle": "@MLB", "name": "MLB", "sport": "Baseball", "comp": "MLB", "prio": 2, "min_sec": 300},
-    {"id": None, "handle": "@NFL", "name": "NFL", "sport": "Foot US", "comp": "NFL", "prio": 2, "min_sec": 420},
+    {"id": "UCoLrcjPV5PbUrUyXq5mjc_A", "handle": "@MLB", "name": "MLB", "sport": "Baseball", "comp": "MLB", "prio": 2, "min_sec": 240},
+    {"id": None, "handle": "@NFL", "name": "NFL", "sport": "Foot US", "comp": "NFL", "prio": 2, "min_sec": 360},
 
     # --- FORMULE 1 ---
-    {"id": None, "handle": "@Formula1", "name": "Formula 1", "sport": "Formule 1", "comp": "Formule 1", "prio": 2, "min_sec": 240},
+    {"id": None, "handle": "@Formula1", "name": "Formula 1", "sport": "Formule 1", "comp": "Formule 1", "prio": 2, "min_sec": 180},
 ]
 
 # 2. Filtres d'inclusion par compétition/chaîne
@@ -60,10 +60,9 @@ FILTERS = {
     "Formule 1": ["qualifying", "race highlights", "sprint highlights"],
 }
 
-# Mots-clés obligatoires et interdits pour ne garder QUE des résumés de matchs/courses
 REQUIRED_MATCH_KEYWORDS = [
-    "résumé", "resume", "highlights", " vs ", " vs. ", " - ", " – ",
-    "qualifying", "race highlights", "sprint highlights"
+    "résumé", "resume", "highlights", " vs ", " vs. ", " - ", " – ", " / ",
+    "buts", "goals", "qualifying", "race highlights", "sprint highlights"
 ]
 
 EXCLUDED_VIDEO_KEYWORDS = [
@@ -182,7 +181,7 @@ def fetch_youtube_videos(days_back: int = 7) -> list:
         if not resp.get("items"):
             continue
         uploads = resp["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
-        items = youtube.playlistItems().list(part="snippet", playlistId=uploads, maxResults=40).execute().get("items", [])
+        items = youtube.playlistItems().list(part="snippet", playlistId=uploads, maxResults=45).execute().get("items", [])
         vid_ids = [i["snippet"]["resourceId"]["videoId"] for i in items if i["snippet"]["publishedAt"] >= cutoff]
         if not vid_ids:
             continue
@@ -204,7 +203,6 @@ def fetch_youtube_videos(days_back: int = 7) -> list:
             pub_date = datetime.strptime(v["snippet"]["publishedAt"][:10], "%Y-%m-%d").date()
             sig = normalize_teams_signature(raw_title)
 
-            # Déduplication entre chaînes (priorité au FR prio=1 sur l'international prio=2)
             duplicate_idx = None
             for idx, existing in enumerate(videos):
                 if existing["sport"] == ch["sport"] and abs((existing["pub_date"] - pub_date).days) <= 1:
@@ -343,7 +341,6 @@ def build_and_sync():
         if (datetime.strptime(curr_ev["date"], "%Y-%m-%d") - datetime.strptime(prev_ev["date"], "%Y-%m-%d")).days <= 2:
             curr_ev["locked_by"] = prev_ev["id"]
 
-    # Nettoyage des champs internes temporaires + déduplication stricte par id
     deduped = {}
     for item in calendar:
         item.pop("ev_date", None)
@@ -353,14 +350,12 @@ def build_and_sync():
 
     calendar.sort(key=lambda x: (x["date"], x["time"]))
 
-    # Fichier local public sans score_label
     output_dir = os.path.join(os.path.dirname(__file__), "..", "www")
     os.makedirs(output_dir, exist_ok=True)
     public_catalog = [{k: v for k, v in item.items() if k != "score_label"} for item in calendar]
     with open(os.path.join(output_dir, "catalog.json"), "w", encoding="utf-8") as f:
         json.dump(public_catalog, f, ensure_ascii=False, indent=2)
 
-    # Envoi complet vers Supabase avec purge des anciennes entrées parasites et insertion propre
     if SUPABASE_URL.startswith("https://") and "TON-PROJET" not in SUPABASE_URL:
         headers = {
             "apikey": SUPABASE_KEY,
@@ -368,7 +363,6 @@ def build_and_sync():
             "Content-Type": "application/json",
             "Prefer": "resolution=merge-duplicates"
         }
-        # Supprime les anciennes vidéos parasites qui ne sont plus dans le catalogue propre
         requests.delete(f"{SUPABASE_URL}/rest/v1/matches?id=not.is.null", headers=headers, timeout=15)
         resp = requests.post(f"{SUPABASE_URL}/rest/v1/matches", headers=headers, json=calendar, timeout=15)
         resp.raise_for_status()
