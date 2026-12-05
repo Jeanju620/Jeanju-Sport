@@ -1,0 +1,11 @@
+{
+  "name": "jeanju-sport",
+  "version": "1.0.0",
+  "description": "Jeanju Sport Android & Google TV wrapper",
+  "private": true,
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  }
+}
