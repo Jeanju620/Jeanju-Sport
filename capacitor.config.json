@@ -1,0 +1,9 @@
+{
+  "appId": "com.jeanju.sport",
+  "appName": "Jeanju Sport",
+  "webDir": "www",
+  "server": {
+    "url": "https://jeanju620.github.io/jeanju-sport/",
+    "cleartext": false
+  }
+}
