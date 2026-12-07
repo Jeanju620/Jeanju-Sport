@@ -446,5 +446,19 @@
     "youtube_id": "xS0qdq9wFRk",
     "video_lang": "FR",
     "locked_by": null
+  },
+  {
+    "id": "t2P6FZ3CLuM",
+    "date": "2026-12-07",
+    "time": "05:56",
+    "sport": "Handball",
+    "comp": "StarLigue",
+    "home": "#HANDBALL ⎮ Aix — Montpellier ⎮Le du match",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-07_aix_montpellier",
+    "youtube_id": "t2P6FZ3CLuM",
+    "video_lang": "FR",
+    "locked_by": null
   }
 ]
