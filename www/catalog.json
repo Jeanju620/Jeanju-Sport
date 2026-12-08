@@ -1,19 +1,5 @@
 [
   {
-    "id": "QHtkr9vGq40",
-    "date": "2026-12-01",
-    "time": "17:10",
-    "sport": "Football",
-    "comp": "Coupes d'Europe",
-    "home": "Le duo qu’on n’a PAS VU VENIR — Anyme et Gilbert Montagné en Tribunes à PSG/AS ROMA",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-01_anyme_duo_gilbert_montagne_pas_psg_roma_tribunes_venir",
-    "youtube_id": "QHtkr9vGq40",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "gCU28BFsqgo",
     "date": "2026-12-01",
     "time": "20:08",
@@ -459,6 +445,48 @@
     "match_key": "2026-12-07_aix_montpellier",
     "youtube_id": "t2P6FZ3CLuM",
     "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "C7OOhpBBTks",
+    "date": "2026-12-07",
+    "time": "17:00",
+    "sport": "Rugby",
+    "comp": "Champions Cup",
+    "home": "A BATTLE IN FRANCE — Clermont vs Leicester 2022 — Investec Champions Cup",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-07_2022_battle_clermont_france_investec_leicester",
+    "youtube_id": "C7OOhpBBTks",
+    "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "3pHHv4O0HCM",
+    "date": "2026-12-07",
+    "time": "20:23",
+    "sport": "Football",
+    "comp": "Ligue 1",
+    "home": "PSG années 2000 ou OM d'aujourd'hui, quels supporters ont le plus souffert ? — Le SAV de la Ligue 1",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-07_2000_annees_aujourd_hui_ont_plus_psg_quels_sav_souffert_supporters",
+    "youtube_id": "3pHHv4O0HCM",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "7RXEGus5q0g",
+    "date": "2026-12-07",
+    "time": "21:32",
+    "sport": "Handball",
+    "comp": "EHF / Sélections INT",
+    "home": "France vs Faroe Islands — — Women's EHF EURO 2026",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-07_2026_ehf_euro_faroe_france_islands_women",
+    "youtube_id": "7RXEGus5q0g",
+    "video_lang": "INT",
     "locked_by": null
   }
 ]
