@@ -1,19 +1,5 @@
 [
   {
-    "id": "gCU28BFsqgo",
-    "date": "2026-12-01",
-    "time": "20:08",
-    "sport": "Football",
-    "comp": "Wrexham AFC",
-    "home": "Triple A — Wrexham AFC vs Portsmouth",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-01_afc_portsmouth_triple_wrexham",
-    "youtube_id": "gCU28BFsqgo",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
     "id": "xTmra0McPxo",
     "date": "2026-12-02",
     "time": "20:03",
@@ -25,20 +11,6 @@
     "match_key": "2026-12-02_laliga_madrid_minuto_real_sociedad",
     "youtube_id": "xTmra0McPxo",
     "video_lang": "INT",
-    "locked_by": null
-  },
-  {
-    "id": "p7aiN8Ck3d8",
-    "date": "2026-12-02",
-    "time": "21:44",
-    "sport": "Football",
-    "comp": "Coupes d'Europe",
-    "home": "La fin de match de FOLIE de CHELSEA contre Crystal Palace — Premier League 2026 — 27 (J13)",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-02_2026_chelsea_contre_crystal_fin_folie_j13_palace_premier",
-    "youtube_id": "p7aiN8Ck3d8",
-    "video_lang": "FR",
     "locked_by": null
   },
   {
@@ -406,20 +378,6 @@
     "locked_by": null
   },
   {
-    "id": "Lt4TSRhQwnI",
-    "date": "2026-12-07",
-    "time": "00:24",
-    "sport": "Foot US",
-    "comp": "NFL",
-    "home": "Can Mr. Rocket TAKE OFF In Arizona?! — Eagles vs Cardinals Week 13 CRAZY Ending",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-07_arizona_can_cardinals_crazy_eagles_ending_off_rocket_take",
-    "youtube_id": "Lt4TSRhQwnI",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
     "id": "xS0qdq9wFRk",
     "date": "2026-12-07",
     "time": "01:10",
@@ -486,6 +444,48 @@
     "status": "past",
     "match_key": "2026-12-07_2026_ehf_euro_faroe_france_islands_women",
     "youtube_id": "7RXEGus5q0g",
+    "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "7kGqa1eYIwo",
+    "date": "2026-12-08",
+    "time": "22:00",
+    "sport": "Foot US",
+    "comp": "NFL",
+    "home": "GAME OF THE WEEK! Philadelphia Eagles vs. Arizona Cardinals FULL GAME — NFL 2026 Season Week 13",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-08_2026_arizona_cardinals_eagles_full_game_nfl_philadelphia_season_the",
+    "youtube_id": "7kGqa1eYIwo",
+    "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "gCfFTtpRb6s",
+    "date": "2026-12-08",
+    "time": "22:16",
+    "sport": "Football",
+    "comp": "Coupes d'Europe",
+    "home": "Le d'Aston Villa / PSG — Ligue des champions 2026 — 27 (J6)",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-08_2026_aston_psg_villa",
+    "youtube_id": "gCfFTtpRb6s",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "mK5qW_YZrtQ",
+    "date": "2026-12-09",
+    "time": "00:00",
+    "sport": "Football",
+    "comp": "Wrexham AFC",
+    "home": "Wrexham AFC vs Charlton Athletic",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-09_afc_athletic_charlton_wrexham",
+    "youtube_id": "mK5qW_YZrtQ",
     "video_lang": "INT",
     "locked_by": null
   }
