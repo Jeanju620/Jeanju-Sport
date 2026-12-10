@@ -126,20 +126,6 @@
     "locked_by": null
   },
   {
-    "id": "3LUahzqSYv8",
-    "date": "2026-12-06",
-    "time": "22:30",
-    "sport": "Football",
-    "comp": "Ligue 1",
-    "home": "Le TOP BUTS de novembre en Ligue 1 McDonald's 🔥",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-06_buts_novembre",
-    "youtube_id": "3LUahzqSYv8",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "zbPoGPR3Crc",
     "date": "2026-12-06",
     "time": "23:00",
@@ -515,6 +501,20 @@
     "match_key": "2026-12-09_2026_bod_glimt_lens",
     "youtube_id": "pYj461bgxsI",
     "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "AUzZRVcHmsw",
+    "date": "2026-12-10",
+    "time": "18:16",
+    "sport": "Football",
+    "comp": "Coupes d'Europe INT",
+    "home": "EVERY Champions League Goal From Matchday 6",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-10_every_from_goal_matchday",
+    "youtube_id": "AUzZRVcHmsw",
+    "video_lang": "INT",
     "locked_by": null
   }
 ]
