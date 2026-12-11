@@ -28,20 +28,6 @@
     "locked_by": null
   },
   {
-    "id": "sqh9bM2mA_Q",
-    "date": "2026-12-05",
-    "time": "19:05",
-    "sport": "Handball",
-    "comp": "EHF / Sélections INT",
-    "home": "France vs Poland — — Women's EHF EURO 2026",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-05_2026_ehf_euro_france_poland_women",
-    "youtube_id": "sqh9bM2mA_Q",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
     "id": "gYVEQWkpIMA",
     "date": "2026-12-06",
     "time": "15:27",
@@ -56,34 +42,6 @@
     "locked_by": null
   },
   {
-    "id": "cOk4PtnabGc",
-    "date": "2026-12-06",
-    "time": "16:01",
-    "sport": "Football",
-    "comp": "Coupes d'Europe",
-    "home": "Les pilotes réagissent au Grand Prix d'Abu Dhabi — F1",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-06_abu_dhabi_grand_pilotes_prix_reagissent",
-    "youtube_id": "cOk4PtnabGc",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
-    "id": "4Y7AbIRtPTU",
-    "date": "2026-12-06",
-    "time": "16:15",
-    "sport": "Football",
-    "comp": "Coupes d'Europe",
-    "home": "La remontée de Max Verstappen à Yas Marina ! — F1",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-06_marina_max_remontee_verstappen_yas",
-    "youtube_id": "4Y7AbIRtPTU",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "VJQGLE7pzAU",
     "date": "2026-12-06",
     "time": "17:20",
@@ -95,20 +53,6 @@
     "match_key": "2026-12-06_athletic_laliga_madrid_minuto_real",
     "youtube_id": "VJQGLE7pzAU",
     "video_lang": "INT",
-    "locked_by": null
-  },
-  {
-    "id": "a_MUf-roHik",
-    "date": "2026-12-06",
-    "time": "18:59",
-    "sport": "Football",
-    "comp": "Coupes d'Europe",
-    "home": "Le de Tottenham / Arsenal — Premier League 2026 — 27 (J14)",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-06_2026_arsenal_j14_premier_tottenham",
-    "youtube_id": "a_MUf-roHik",
-    "video_lang": "FR",
     "locked_by": null
   },
   {
@@ -252,20 +196,6 @@
     "locked_by": null
   },
   {
-    "id": "Xp9d3dTOK9w",
-    "date": "2026-12-06",
-    "time": "23:00",
-    "sport": "Football",
-    "comp": "Ligue 1",
-    "home": "Le PSG REMPORTE une 10ème d'AFFILÉE à Toulouse — 13ème journée — Ligue 1 McDonald's 26/27",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-06_10eme_13eme_affilee_psg_remporte_toulouse_une_victoire",
-    "youtube_id": "Xp9d3dTOK9w",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "HJ30-TkWnn0",
     "date": "2026-12-06",
     "time": "23:08",
@@ -392,20 +322,6 @@
     "locked_by": null
   },
   {
-    "id": "7kGqa1eYIwo",
-    "date": "2026-12-08",
-    "time": "22:00",
-    "sport": "Foot US",
-    "comp": "NFL",
-    "home": "GAME OF THE WEEK! Philadelphia Eagles vs. Arizona Cardinals FULL GAME — NFL 2026 Season Week 13",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-08_2026_arizona_cardinals_eagles_full_game_nfl_philadelphia_season_the",
-    "youtube_id": "7kGqa1eYIwo",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
     "id": "gCfFTtpRb6s",
     "date": "2026-12-08",
     "time": "22:16",
@@ -416,34 +332,6 @@
     "status": "past",
     "match_key": "2026-12-08_2026_aston_psg_villa",
     "youtube_id": "gCfFTtpRb6s",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
-    "id": "mK5qW_YZrtQ",
-    "date": "2026-12-09",
-    "time": "00:00",
-    "sport": "Football",
-    "comp": "Wrexham AFC",
-    "home": "Wrexham AFC vs Charlton Athletic",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-09_afc_athletic_charlton_wrexham",
-    "youtube_id": "mK5qW_YZrtQ",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
-    "id": "NgJeWfvG8hc",
-    "date": "2026-12-09",
-    "time": "19:24",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "PALMEIRAS écarte TOLUCA et se rapproche d'un CHOC face au PSG",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-09_choc_ecarte_face_palmeiras_psg_rapproche_toluca",
-    "youtube_id": "NgJeWfvG8hc",
     "video_lang": "FR",
     "locked_by": null
   },
@@ -515,6 +403,48 @@
     "match_key": "2026-12-10_every_from_goal_matchday",
     "youtube_id": "AUzZRVcHmsw",
     "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "mj1nkzm8XCk",
+    "date": "2026-12-10",
+    "time": "21:09",
+    "sport": "Football",
+    "comp": "Wrexham AFC",
+    "home": "TRIPLE A — Wrexham AFC vs Charlton Athletic",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-10_afc_athletic_charlton_triple_wrexham",
+    "youtube_id": "mj1nkzm8XCk",
+    "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "CrwHuQfGgoE",
+    "date": "2026-12-10",
+    "time": "21:45",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "PSG — VESZPRÉM, un CHOC pour la première place en Ligue des Champions",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-10_choc_place_pour_premiere_psg_veszprem",
+    "youtube_id": "CrwHuQfGgoE",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "HCfDfUV7P-4",
+    "date": "2026-12-10",
+    "time": "22:16",
+    "sport": "Football",
+    "comp": "Coupes d'Europe",
+    "home": "Le de Lyon / Union St Gilloise — Ligue Europa 2026 — 27 (J6)",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-10_2026_gilloise_lyon_union",
+    "youtube_id": "HCfDfUV7P-4",
+    "video_lang": "FR",
     "locked_by": null
   }
 ]
