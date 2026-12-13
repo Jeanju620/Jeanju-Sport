@@ -84,20 +84,6 @@
     "locked_by": null
   },
   {
-    "id": "qFjM7Bva7uE",
-    "date": "2026-12-06",
-    "time": "23:00",
-    "sport": "Football",
-    "comp": "Ligue 1",
-    "home": "Ueda RÉPOND à Archer, Lille NEUTRALISÉ par Auxerre — 13ème journée — Ligue 1 McDonald's 26/27",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-06_13eme_archer_auxerre_lille_neutralise_par_repond_ueda",
-    "youtube_id": "qFjM7Bva7uE",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "HJ30-TkWnn0",
     "date": "2026-12-06",
     "time": "23:08",
@@ -207,20 +193,6 @@
     "match_key": "2026-12-07_2026_ehf_euro_faroe_france_islands_women",
     "youtube_id": "7RXEGus5q0g",
     "video_lang": "INT",
-    "locked_by": null
-  },
-  {
-    "id": "gCfFTtpRb6s",
-    "date": "2026-12-08",
-    "time": "22:16",
-    "sport": "Football",
-    "comp": "Coupes d'Europe",
-    "home": "Le d'Aston Villa / PSG — Ligue des champions 2026 — 27 (J6)",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-08_2026_aston_psg_villa",
-    "youtube_id": "gCfFTtpRb6s",
-    "video_lang": "FR",
     "locked_by": null
   },
   {
@@ -364,20 +336,6 @@
     "locked_by": null
   },
   {
-    "id": "T9pIhs_Imog",
-    "date": "2026-12-11",
-    "time": "22:07",
-    "sport": "Rugby",
-    "comp": "Champions Cup",
-    "home": "END — TO — END — Stade Francais Paris v Northampton Saints — Investec Champions Cup Instant",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-11_end_francais_instant_investec_northampton_paris_saints",
-    "youtube_id": "T9pIhs_Imog",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
     "id": "Eb0CVgB512s",
     "date": "2026-12-11",
     "time": "23:40",
@@ -444,6 +402,48 @@
     "status": "past",
     "match_key": "2026-12-12_asm_auvergne_clermont_dramatic_finish_investec_leicester_tigers",
     "youtube_id": "8esDhjs7D00",
+    "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "IhYAwbpySwQ",
+    "date": "2026-12-12",
+    "time": "19:59",
+    "sport": "Football",
+    "comp": "Coupes d'Europe",
+    "home": "Le du MATCH ÉPIQUE entre Man City / Chelsea — Premier League 2026 — 27 (J15)",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-12_2026_chelsea_city_entre_epique_j15_man_premier",
+    "youtube_id": "IhYAwbpySwQ",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "3deK56Q1ZaU",
+    "date": "2026-12-12",
+    "time": "20:04",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "PALMEIRAS — MAMELODI, qui pour affronter le PSG en FINALE ?",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-12_affronter_finale_mamelodi_palmeiras_pour_psg_qui",
+    "youtube_id": "3deK56Q1ZaU",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "Fiw2pHfJs8E",
+    "date": "2026-12-12",
+    "time": "22:48",
+    "sport": "Rugby",
+    "comp": "Champions Cup",
+    "home": "UNBEATABLE TOULON — RC Toulon vs Black Lion — EPCR Challenge Cup Instant",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-12_black_challenge_epcr_instant_lion_toulon_unbeatable",
+    "youtube_id": "Fiw2pHfJs8E",
     "video_lang": "INT",
     "locked_by": null
   }
