@@ -530,5 +530,47 @@
     "youtube_id": "W2rMjMauNnI",
     "video_lang": "FR",
     "locked_by": null
+  },
+  {
+    "id": "fJR1ThiEWpY",
+    "date": "2026-12-15",
+    "time": "17:00",
+    "sport": "Football",
+    "comp": "Coupes d'Europe INT",
+    "home": "Can Kevin De Bruyne Recognise These ICONIC Champions League Goals?",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-15_bruyne_can_goals_iconic_kevin_recognise_these",
+    "youtube_id": "fJR1ThiEWpY",
+    "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "ycc51fiUawg",
+    "date": "2026-12-15",
+    "time": "18:57",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "FRANCE — SUÈDE, les BLEUES nous font vibrer jusqu'à la DERNIÈRE SECONDE",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-15_bleues_derniere_font_france_jusqu_nous_seconde_suede_vibrer",
+    "youtube_id": "ycc51fiUawg",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "ZESh3h_Aqlw",
+    "date": "2026-12-15",
+    "time": "19:02",
+    "sport": "Handball",
+    "comp": "EHF / Sélections INT",
+    "home": "France vs Sweden — — Women's EHF EURO 2026",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-15_2026_ehf_euro_france_sweden_women",
+    "youtube_id": "ZESh3h_Aqlw",
+    "video_lang": "INT",
+    "locked_by": null
   }
 ]
