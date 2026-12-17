@@ -1,19 +1,5 @@
 [
   {
-    "id": "AUzZRVcHmsw",
-    "date": "2026-12-10",
-    "time": "18:16",
-    "sport": "Football",
-    "comp": "Coupes d'Europe INT",
-    "home": "EVERY Champions League Goal From Matchday 6",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-10_every_from_goal_matchday",
-    "youtube_id": "AUzZRVcHmsw",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
     "id": "mj1nkzm8XCk",
     "date": "2026-12-10",
     "time": "21:09",
@@ -322,20 +308,6 @@
     "locked_by": null
   },
   {
-    "id": "UpqoEeUf3kk",
-    "date": "2026-12-13",
-    "time": "23:00",
-    "sport": "Football",
-    "comp": "Ligue 1",
-    "home": "Diawara DOUCHE Brest à la 99e, Troyes REPART EN AVANT — 14ème journée — Ligue 1 McDonald's 26/27",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-13_14eme_99e_avant_brest_diawara_douche_repart_troyes",
-    "youtube_id": "UpqoEeUf3kk",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "u2f3ZlupFdI",
     "date": "2026-12-13",
     "time": "23:00",
@@ -543,6 +515,20 @@
     "match_key": "2026-12-16_back_coupe_encore_fait_fifa_intercontinentale_psg_remporte",
     "youtube_id": "udtV_ZT1tPc",
     "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "a6gkzAd_fOA",
+    "date": "2026-12-17",
+    "time": "18:00",
+    "sport": "Football",
+    "comp": "Coupes d'Europe INT",
+    "home": "EVERY Women's Champions League Goal From Matchday 6",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-17_every_from_goal_matchday_women",
+    "youtube_id": "a6gkzAd_fOA",
+    "video_lang": "INT",
     "locked_by": null
   }
 ]
