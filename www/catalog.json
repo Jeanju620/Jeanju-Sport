@@ -1,19 +1,5 @@
 [
   {
-    "id": "-nn1NSHTlbI",
-    "date": "2026-12-11",
-    "time": "21:21",
-    "sport": "Handball",
-    "comp": "EHF / Sélections INT",
-    "home": "Netherlands vs France — — Women's EHF EURO 2026",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-11_2026_ehf_euro_france_netherlands_women",
-    "youtube_id": "-nn1NSHTlbI",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
     "id": "Eb0CVgB512s",
     "date": "2026-12-11",
     "time": "23:40",
@@ -66,34 +52,6 @@
     "status": "past",
     "match_key": "2026-12-12_2026_chelsea_city_entre_epique_j15_man_premier",
     "youtube_id": "IhYAwbpySwQ",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
-    "id": "xJwhhaMejbg",
-    "date": "2026-12-13",
-    "time": "17:57",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "HISTORIQUE ! NANTES met fin à l’énorme série d’INVINCIBILITÉ du PSG",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-13_enorme_fin_historique_invincibilite_met_nantes_psg_serie",
-    "youtube_id": "xJwhhaMejbg",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
-    "id": "TRzY9r-Gx-s",
-    "date": "2026-12-13",
-    "time": "18:48",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "BATTUE sur le FIL par l'ALLEMAGNE, la FRANCE se complique la TACHE",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-13_allemagne_battue_complique_fil_france_par_sur_tache",
-    "youtube_id": "TRzY9r-Gx-s",
     "video_lang": "FR",
     "locked_by": null
   },
@@ -501,6 +459,62 @@
     "match_key": "2026-12-17_avila_copa_del_madrid_minuto_real_rey",
     "youtube_id": "cQz8S9AYaUg",
     "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "5cKkrlRqhTM",
+    "date": "2026-12-18",
+    "time": "18:59",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "NICE bat TOULOUSE et élimine la première LIGUE 1",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-18_bat_elimine_nice_premiere_toulouse",
+    "youtube_id": "5cKkrlRqhTM",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "Hmzq3qhEfyc",
+    "date": "2026-12-18",
+    "time": "21:39",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "La FRANCE EN FINALE après l’exploit contre la Norvège, au bout du suspense",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-18_apres_bout_contre_exploit_finale_france_norvege_suspense",
+    "youtube_id": "Hmzq3qhEfyc",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "AQkqvxRgHLc",
+    "date": "2026-12-18",
+    "time": "21:50",
+    "sport": "Handball",
+    "comp": "EHF / Sélections INT",
+    "home": "Norway vs France — — Women's EHF EURO 2026",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-18_2026_ehf_euro_france_norway_women",
+    "youtube_id": "AQkqvxRgHLc",
+    "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "fj1e7cY0b2w",
+    "date": "2026-12-18",
+    "time": "22:08",
+    "sport": "Football",
+    "comp": "Coupes d'Europe",
+    "home": "Une fin de match RENVERSANTE, le de OM / Montpellier FC — Arkema Première Ligue 2026 — 27",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-18_2026_arkema_fin_montpellier_premiere_renversante_une",
+    "youtube_id": "fj1e7cY0b2w",
+    "video_lang": "FR",
     "locked_by": null
   }
 ]
