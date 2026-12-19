@@ -308,20 +308,6 @@
     "locked_by": null
   },
   {
-    "id": "ycc51fiUawg",
-    "date": "2026-12-15",
-    "time": "18:57",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "FRANCE — SUÈDE, les BLEUES nous font vibrer jusqu'à la DERNIÈRE SECONDE",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-15_bleues_derniere_font_france_jusqu_nous_seconde_suede_vibrer",
-    "youtube_id": "ycc51fiUawg",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "nRmzmXtHXgo",
     "date": "2026-12-16",
     "time": "16:19",
@@ -444,6 +430,20 @@
     "status": "past",
     "match_key": "2026-12-18_2026_arkema_fin_montpellier_premiere_renversante_une",
     "youtube_id": "fj1e7cY0b2w",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "eAPkT0z_rFk",
+    "date": "2026-12-19",
+    "time": "16:35",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "HÉROÏQUES, les Réunionnais de LA TAMPONNAISE s'inclinent d'un rien à MONTPELLIER",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-19_heroiques_inclinent_montpellier_reunionnais_rien_tamponnaise",
+    "youtube_id": "eAPkT0z_rFk",
     "video_lang": "FR",
     "locked_by": null
   }
