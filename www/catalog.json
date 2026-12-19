@@ -1,19 +1,5 @@
 [
   {
-    "id": "GlfdJ-ccyfc",
-    "date": "2026-12-12",
-    "time": "09:00",
-    "sport": "Football",
-    "comp": "Coupes d'Europe",
-    "home": "CE QUE VOUS N'AVEZ PAS VU DE ASTON VILLA / PSG — Ligue des champions 2026 — 27",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-12_2026_aston_avez_pas_psg_que_villa_vous",
-    "youtube_id": "GlfdJ-ccyfc",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "IhYAwbpySwQ",
     "date": "2026-12-12",
     "time": "19:59",
@@ -304,20 +290,6 @@
     "status": "past",
     "match_key": "2026-12-14_avec_enrique_genesio_j14_johan_luis_merite_micoud_qui_sav",
     "youtube_id": "fSqCmLw41Ew",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
-    "id": "W2rMjMauNnI",
-    "date": "2026-12-14",
-    "time": "21:45",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "Montpellier rate l’occasion de monter sur le podium contre Sochaux",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-14_contre_monter_montpellier_occasion_podium_rate_sochaux_sur",
-    "youtube_id": "W2rMjMauNnI",
     "video_lang": "FR",
     "locked_by": null
   },
