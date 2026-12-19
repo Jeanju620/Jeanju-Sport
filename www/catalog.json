@@ -1,19 +1,5 @@
 [
   {
-    "id": "IhYAwbpySwQ",
-    "date": "2026-12-12",
-    "time": "19:59",
-    "sport": "Football",
-    "comp": "Coupes d'Europe",
-    "home": "Le du MATCH ÉPIQUE entre Man City / Chelsea — Premier League 2026 — 27 (J15)",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-12_2026_chelsea_city_entre_epique_j15_man_premier",
-    "youtube_id": "IhYAwbpySwQ",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "xaN8S2XLDLs",
     "date": "2026-12-13",
     "time": "19:17",
@@ -308,20 +294,6 @@
     "locked_by": null
   },
   {
-    "id": "nRmzmXtHXgo",
-    "date": "2026-12-16",
-    "time": "16:19",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "La FRANCE surclasse la Croatie et reste en vie pour les demi — finales",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-16_croatie_demi_finales_france_pour_reste_surclasse_vie",
-    "youtube_id": "nRmzmXtHXgo",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "Ia6kKp3iCr0",
     "date": "2026-12-16",
     "time": "16:48",
@@ -333,20 +305,6 @@
     "match_key": "2026-12-16_2026_croatia_ehf_euro_france_women",
     "youtube_id": "Ia6kKp3iCr0",
     "video_lang": "INT",
-    "locked_by": null
-  },
-  {
-    "id": "udtV_ZT1tPc",
-    "date": "2026-12-16",
-    "time": "18:10",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "Le PSG fait le BACK — TO — BACK et remporte encore la Coupe intercontinentale de la FIFA",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-16_back_coupe_encore_fait_fifa_intercontinentale_psg_remporte",
-    "youtube_id": "udtV_ZT1tPc",
-    "video_lang": "FR",
     "locked_by": null
   },
   {
@@ -444,6 +402,20 @@
     "status": "past",
     "match_key": "2026-12-19_heroiques_inclinent_montpellier_reunionnais_rien_tamponnaise",
     "youtube_id": "eAPkT0z_rFk",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "iS0BqJfwY5I",
+    "date": "2026-12-19",
+    "time": "19:08",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "Brest SAUVÉ AU DERNIER MOMENT chez Châteaubriant",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-19_brest_chateaubriant_chez_dernier_moment_sauve",
+    "youtube_id": "iS0BqJfwY5I",
     "video_lang": "FR",
     "locked_by": null
   }
