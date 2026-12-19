@@ -1,33 +1,5 @@
 [
   {
-    "id": "Eb0CVgB512s",
-    "date": "2026-12-11",
-    "time": "23:40",
-    "sport": "Football",
-    "comp": "Coupes d'Europe",
-    "home": "Alexis \"Barboza\" Nicolas / Bilal Bakhouche — Chareuf – Main Event ARES 46",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-11_alexis_ares_bakhouche_barboza_bilal_chareuf_event_main_nicolas",
-    "youtube_id": "Eb0CVgB512s",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
-    "id": "_la6Pe7f-2c",
-    "date": "2026-12-12",
-    "time": "00:00",
-    "sport": "Football",
-    "comp": "Wrexham AFC",
-    "home": "Bolton Wanderers vs Wrexham AFC",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-12_afc_bolton_wanderers_wrexham",
-    "youtube_id": "_la6Pe7f-2c",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
     "id": "GlfdJ-ccyfc",
     "date": "2026-12-12",
     "time": "09:00",
