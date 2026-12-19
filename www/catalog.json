@@ -418,5 +418,19 @@
     "youtube_id": "iS0BqJfwY5I",
     "video_lang": "FR",
     "locked_by": null
+  },
+  {
+    "id": "fBLo6yEZRaU",
+    "date": "2026-12-19",
+    "time": "22:02",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "Le PSG SE RÉGALE face à la Saint — Pierre de Milizac",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-19_face_milizac_pierre_psg_regale_saint",
+    "youtube_id": "fBLo6yEZRaU",
+    "video_lang": "FR",
+    "locked_by": null
   }
 ]
