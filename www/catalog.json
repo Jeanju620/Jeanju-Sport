@@ -1,19 +1,5 @@
 [
   {
-    "id": "fJR1ThiEWpY",
-    "date": "2026-12-15",
-    "time": "17:00",
-    "sport": "Football",
-    "comp": "Coupes d'Europe INT",
-    "home": "Can Kevin De Bruyne Recognise These ICONIC Champions League Goals?",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-15_bruyne_can_goals_iconic_kevin_recognise_these",
-    "youtube_id": "fJR1ThiEWpY",
-    "video_lang": "INT",
-    "locked_by": null
-  },
-  {
     "id": "Ia6kKp3iCr0",
     "date": "2026-12-16",
     "time": "16:48",
@@ -182,20 +168,6 @@
     "locked_by": null
   },
   {
-    "id": "5rym-iP6R6A",
-    "date": "2026-12-21",
-    "time": "14:29",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "Les DINGUERIES des 32èmes — Le ZAP COUPE de FRANCE",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-21_32emes_coupe_dingueries_france_zap",
-    "youtube_id": "5rym-iP6R6A",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "elN2lT9r034",
     "date": "2026-12-21",
     "time": "18:59",
@@ -263,6 +235,20 @@
     "match_key": "2026-12-22_goals_hour",
     "youtube_id": "Vh0gj7PZ5iY",
     "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "TYrpPHj-GYs",
+    "date": "2026-12-22",
+    "time": "16:32",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "122 BUTS en 32èmes de finale — La COUPE DE FRANCE affole les compteurs",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-22_122_32emes_affole_buts_compteurs_coupe_finale_france",
+    "youtube_id": "TYrpPHj-GYs",
+    "video_lang": "FR",
     "locked_by": null
   }
 ]
