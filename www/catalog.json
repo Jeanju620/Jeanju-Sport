@@ -84,20 +84,6 @@
     "locked_by": null
   },
   {
-    "id": "eAPkT0z_rFk",
-    "date": "2026-12-19",
-    "time": "16:35",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "HÉROÏQUES, les Réunionnais de LA TAMPONNAISE s'inclinent d'un rien à MONTPELLIER",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-19_heroiques_inclinent_montpellier_reunionnais_rien_tamponnaise",
-    "youtube_id": "eAPkT0z_rFk",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "iS0BqJfwY5I",
     "date": "2026-12-19",
     "time": "19:08",
@@ -131,10 +117,10 @@
     "time": "15:47",
     "sport": "Football",
     "comp": "Coupes & Liga FR",
-    "home": "MARSEILLE surclasse l'US CASTANET dans un festival de buts",
+    "home": "GOUIRI EN FEU, MARSEILLE surclasse l'US CASTANET dans un festival de buts",
     "away": "",
     "status": "past",
-    "match_key": "2026-12-20_buts_castanet_dans_festival_marseille_surclasse",
+    "match_key": "2026-12-20_buts_castanet_dans_festival_feu_gouiri_marseille_surclasse",
     "youtube_id": "-JbPStGg838",
     "video_lang": "FR",
     "locked_by": null
@@ -196,20 +182,6 @@
     "locked_by": null
   },
   {
-    "id": "2h-zac3EMxM",
-    "date": "2026-12-21",
-    "time": "10:35",
-    "sport": "Rugby",
-    "comp": "Équipe de France Rugby",
-    "home": "France moins 20 ans — Les PLUS BEAUX essais de l'année 2026",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-21_2026_annee_ans_beaux_essais_france_moins_plus",
-    "youtube_id": "2h-zac3EMxM",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "5rym-iP6R6A",
     "date": "2026-12-21",
     "time": "14:29",
@@ -249,6 +221,48 @@
     "match_key": "2026-12-21_2026_aston_chelsea_j16_premier_villa",
     "youtube_id": "l6Ec7KgB-jE",
     "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "s8sHEEw8ZXA",
+    "date": "2026-12-22",
+    "time": "09:46",
+    "sport": "Rugby",
+    "comp": "Équipe de France Rugby",
+    "home": "XV de France féminin — Les PLUS BEAUX essais de l'année 2026",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-22_2026_annee_beaux_essais_feminin_france_plus",
+    "youtube_id": "s8sHEEw8ZXA",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "UNWUbJllGbQ",
+    "date": "2026-12-22",
+    "time": "10:30",
+    "sport": "Football",
+    "comp": "Coupes & Liga FR",
+    "home": "IMMERSION dans un choc de District 1 à Lyon ! – beIN SQUAD",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-22_bein_choc_dans_district_immersion_lyon_squad",
+    "youtube_id": "UNWUbJllGbQ",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "Vh0gj7PZ5iY",
+    "date": "2026-12-22",
+    "time": "15:00",
+    "sport": "Football",
+    "comp": "Coupes d'Europe INT",
+    "home": "1 Hour of Champions League Goals",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-22_goals_hour",
+    "youtube_id": "Vh0gj7PZ5iY",
+    "video_lang": "INT",
     "locked_by": null
   }
 ]
