@@ -70,20 +70,6 @@
     "locked_by": null
   },
   {
-    "id": "iS0BqJfwY5I",
-    "date": "2026-12-19",
-    "time": "19:08",
-    "sport": "Football",
-    "comp": "Coupes & Liga FR",
-    "home": "Brest SAUVÉ AU DERNIER MOMENT chez Châteaubriant",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-19_brest_chateaubriant_chez_dernier_moment_sauve",
-    "youtube_id": "iS0BqJfwY5I",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
     "id": "fBLo6yEZRaU",
     "date": "2026-12-19",
     "time": "22:02",
@@ -168,6 +154,20 @@
     "locked_by": null
   },
   {
+    "id": "2h-zac3EMxM",
+    "date": "2026-12-21",
+    "time": "10:35",
+    "sport": "Rugby",
+    "comp": "Équipe de France Rugby",
+    "home": "France moins 20 ans — Les PLUS BEAUX essais de l'année 2026",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-21_2026_annee_ans_beaux_essais_france_moins_plus",
+    "youtube_id": "2h-zac3EMxM",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
     "id": "elN2lT9r034",
     "date": "2026-12-21",
     "time": "18:59",
@@ -192,20 +192,6 @@
     "status": "past",
     "match_key": "2026-12-21_2026_aston_chelsea_j16_premier_villa",
     "youtube_id": "l6Ec7KgB-jE",
-    "video_lang": "FR",
-    "locked_by": null
-  },
-  {
-    "id": "s8sHEEw8ZXA",
-    "date": "2026-12-22",
-    "time": "09:46",
-    "sport": "Rugby",
-    "comp": "Équipe de France Rugby",
-    "home": "XV de France féminin — Les PLUS BEAUX essais de l'année 2026",
-    "away": "",
-    "status": "past",
-    "match_key": "2026-12-22_2026_annee_beaux_essais_feminin_france_plus",
-    "youtube_id": "s8sHEEw8ZXA",
     "video_lang": "FR",
     "locked_by": null
   },
@@ -248,6 +234,20 @@
     "status": "past",
     "match_key": "2026-12-22_122_32emes_affole_buts_compteurs_coupe_finale_france",
     "youtube_id": "TYrpPHj-GYs",
+    "video_lang": "FR",
+    "locked_by": null
+  },
+  {
+    "id": "yUyv1LaD7EI",
+    "date": "2026-12-23",
+    "time": "10:29",
+    "sport": "Rugby",
+    "comp": "Équipe de France Rugby",
+    "home": "XV de France — Les PLUS BEAUX essais de l'année 2026",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-23_2026_annee_beaux_essais_france_plus",
+    "youtube_id": "yUyv1LaD7EI",
     "video_lang": "FR",
     "locked_by": null
   }
