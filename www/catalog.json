@@ -166,5 +166,19 @@
     "youtube_id": "J3IkwhY-H3c",
     "video_lang": "INT",
     "locked_by": null
+  },
+  {
+    "id": "mwwhCtEfmts",
+    "date": "2026-12-27",
+    "time": "00:00",
+    "sport": "Football",
+    "comp": "Wrexham AFC",
+    "home": "Stoke City vs Wrexham AFC",
+    "away": "",
+    "status": "past",
+    "match_key": "2026-12-27_afc_city_stoke_wrexham",
+    "youtube_id": "mwwhCtEfmts",
+    "video_lang": "INT",
+    "locked_by": null
   }
 ]
