@@ -110,5 +110,33 @@
     "youtube_id": "gCpKKiIsAOk",
     "video_lang": "INT",
     "locked_by": null
+  },
+  {
+    "id": "Y57jWk3WLTA",
+    "date": "2027-01-01",
+    "time": "15:00",
+    "sport": "Football",
+    "comp": "Coupes d'Europe INT",
+    "home": "BEST Champions League Goals From 2026",
+    "away": "",
+    "status": "past",
+    "match_key": "2027-01-01_2026_best_from_goals",
+    "youtube_id": "Y57jWk3WLTA",
+    "video_lang": "INT",
+    "locked_by": null
+  },
+  {
+    "id": "FpGkFSltLIA",
+    "date": "2027-01-01",
+    "time": "17:00",
+    "sport": "Foot US",
+    "comp": "NFL",
+    "home": "Cam vs. the Legion of Boom (Panthers vs. Seahawks 2014 NFC Divisional) — Throwback Game of the Week",
+    "away": "",
+    "status": "past",
+    "match_key": "2027-01-01_2014_boom_cam_divisional_game_legion_nfc_panthers_seahawks_the_throwback",
+    "youtube_id": "FpGkFSltLIA",
+    "video_lang": "INT",
+    "locked_by": null
   }
 ]
