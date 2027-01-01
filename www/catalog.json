@@ -138,5 +138,19 @@
     "youtube_id": "FpGkFSltLIA",
     "video_lang": "INT",
     "locked_by": null
+  },
+  {
+    "id": "edQ_TheFzIs",
+    "date": "2027-01-01",
+    "time": "17:13",
+    "sport": "Football",
+    "comp": "Wrexham AFC",
+    "home": "HOT TAKE — Wrexham vs Bolton Wanderers",
+    "away": "",
+    "status": "past",
+    "match_key": "2027-01-01_bolton_hot_take_wanderers_wrexham",
+    "youtube_id": "edQ_TheFzIs",
+    "video_lang": "INT",
+    "locked_by": null
   }
 ]
